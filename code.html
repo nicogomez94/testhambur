@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>El Bodeg&oacute;n Digital | MKT Con Sustancia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#570008",
+                        "surface-bright": "#fdf6e3",
+                        "on-tertiary-fixed": "#265143",
+                        "primary-dim": "#893600",
+                        "surface-container-low": "#f8f0dc",
+                        "primary": "#9c3f00",
+                        "secondary": "#745700",
+                        "on-secondary-container": "#5b4400",
+                        "secondary-fixed": "#ffca44",
+                        "tertiary-dim": "#2d5749",
+                        "primary-container": "#ff7a2f",
+                        "inverse-surface": "#100e05",
+                        "on-tertiary-container": "#396455",
+                        "inverse-primary": "#fe6b00",
+                        "on-primary-fixed": "#000000",
+                        "on-tertiary-fixed-variant": "#446e5f",
+                        "surface-container-highest": "#e4ddc5",
+                        "on-secondary-fixed": "#443100",
+                        "outline-variant": "#b2ad9c",
+                        "surface-container": "#efe8d2",
+                        "surface-tint": "#9c3f00",
+                        "on-secondary": "#fff1da",
+                        "surface-variant": "#e4ddc5",
+                        "tertiary-container": "#cffeea",
+                        "secondary-container": "#ffca44",
+                        "on-primary-container": "#401500",
+                        "on-primary": "#fff0ea",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#f66700",
+                        "secondary-fixed-dim": "#f5bb00",
+                        "on-error": "#ffefee",
+                        "outline": "#7b7767",
+                        "surface-dim": "#dcd4bb",
+                        "error-container": "#fb5151",
+                        "background": "#fdf6e3",
+                        "surface": "#fdf6e3",
+                        "error-dim": "#9f0519",
+                        "on-background": "#322f22",
+                        "on-surface-variant": "#5f5b4d",
+                        "on-tertiary": "#cefde9",
+                        "error": "#b31b25",
+                        "on-secondary-fixed-variant": "#674d00",
+                        "inverse-on-surface": "#a29d8c",
+                        "tertiary-fixed-dim": "#c1efdc",
+                        "on-surface": "#322f22",
+                        "tertiary-fixed": "#cffeea",
+                        "secondary-dim": "#654c00",
+                        "on-primary-fixed-variant": "#4f1c00",
+                        "primary-fixed": "#ff7a2f",
+                        "surface-container-high": "#eae2cb",
+                        "tertiary": "#396455"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background:
+                radial-gradient(circle at top left, rgba(255, 122, 47, 0.18), transparent 30%),
+                radial-gradient(circle at top right, rgba(207, 254, 234, 0.7), transparent 26%),
+                linear-gradient(180deg, #fff8e9 0%, #fdf6e3 44%, #f3ead2 100%);
+        }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Epilogue', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .grain-overlay {
+            background-image: radial-gradient(rgba(50, 47, 34, 0.08) 0.6px, transparent 0.6px);
+            background-size: 12px 12px;
+            opacity: 0.18;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen font-body text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<div class="relative overflow-x-hidden">
+<div class="grain-overlay absolute inset-0"></div>
+
+<nav class="fixed inset-x-0 top-0 z-50 px-4 pt-4">
+<div class="mx-auto flex max-w-6xl items-center justify-between rounded-full border border-white/60 bg-[#fdf6e3]/90 px-5 py-4 shadow-[0_24px_60px_-28px_rgba(61,43,0,0.35)] backdrop-blur-xl md:px-7">
+<a class="text-2xl font-black italic tracking-tighter text-primary transition-transform duration-300 hover:scale-105" href="#inicio">EL BODEG&Oacute;N</a>
+<div class="hidden items-center gap-8 md:flex">
+<a class="font-headline text-sm font-bold uppercase tracking-[0.16em] text-tertiary transition-colors hover:text-primary" href="#laburo">Laburo</a>
+<a class="font-headline text-sm font-bold uppercase tracking-[0.16em] text-tertiary transition-colors hover:text-primary" href="#servicios">Servicios</a>
+<a class="font-headline text-sm font-bold uppercase tracking-[0.16em] text-tertiary transition-colors hover:text-primary" href="#equipo">Equipo</a>
+<a class="font-headline text-sm font-bold uppercase tracking-[0.16em] text-tertiary transition-colors hover:text-primary" href="#hablemos">Hablemos</a>
+</div>
+<a class="rounded-full bg-primary px-4 py-2 font-headline text-sm font-bold uppercase tracking-[0.14em] text-on-primary shadow-[0_16px_30px_-18px_rgba(156,63,0,0.8)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary-dim" href="#hablemos">Agenda una llamada</a>
+</div>
+</nav>
+
+<main>
+<header class="relative px-6 pb-20 pt-32 md:pb-24 md:pt-40 lg:pb-28" id="inicio">
+<div class="absolute inset-x-0 top-0 -z-10 h-[44rem] bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.75),transparent_58%)]"></div>
+<div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[minmax(0,1fr)_26rem] lg:gap-10">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 rounded-full border border-white/70 bg-tertiary-container/90 px-4 py-2 text-sm font-bold uppercase tracking-[0.18em] text-on-tertiary-container shadow-[0_18px_40px_-26px_rgba(57,100,85,0.8)]">
+<span class="material-symbols-outlined text-base">local_fire_department</span>
+<span>Agencia creativa de Buenos Aires</span>
+</div>
+<h1 class="mt-7 max-w-4xl font-headline text-5xl font-black uppercase leading-[0.92] tracking-[-0.06em] text-on-surface sm:text-6xl md:text-7xl lg:text-[6.6rem]">
+MKT con
+<span class="block text-transparent bg-gradient-to-r from-primary via-primary-container to-secondary bg-clip-text">sustancia.</span>
+</h1>
+<p class="mt-6 max-w-2xl text-lg leading-relaxed text-on-surface-variant md:text-xl">
+Olvidate del humo. Cocinamos estrategia, contenido y pauta con una mirada m&aacute;s filosa y m&aacute;s humana para que tu marca deje de improvisar y empiece a crecer con calle.
+</p>
+<div class="mt-8 flex flex-col gap-3 sm:flex-row">
+<a class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-8 py-4 font-headline text-base font-bold uppercase tracking-[0.14em] text-on-primary shadow-[0_22px_45px_-18px_rgba(156,63,0,0.7)] transition-all duration-300 hover:-translate-y-1 hover:bg-primary-dim" href="#servicios">
+Ver men&uacute; de servicios
+<span class="material-symbols-outlined text-xl">south_east</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 rounded-full border border-outline-variant/70 bg-white/50 px-8 py-4 font-headline text-base font-bold uppercase tracking-[0.14em] text-tertiary transition-all duration-300 hover:-translate-y-1 hover:border-tertiary hover:bg-white/75" href="#laburo">
+Ver casos reales
+<span class="material-symbols-outlined text-xl">trending_up</span>
+</a>
+</div>
+<div class="mt-10 grid gap-4 sm:grid-cols-3">
+<div class="rounded-[1.8rem] border border-white/70 bg-white/55 px-5 py-5 shadow-[0_18px_50px_-30px_rgba(50,47,34,0.5)]">
+<p class="text-3xl font-black tracking-tight text-primary">+28</p>
+<p class="mt-2 text-sm font-semibold uppercase tracking-[0.16em] text-on-surface-variant">Marcas activas</p>
+</div>
+<div class="rounded-[1.8rem] border border-white/70 bg-white/55 px-5 py-5 shadow-[0_18px_50px_-30px_rgba(50,47,34,0.5)]">
+<p class="text-3xl font-black tracking-tight text-tertiary">3x</p>
+<p class="mt-2 text-sm font-semibold uppercase tracking-[0.16em] text-on-surface-variant">Promedio de ROAS</p>
+</div>
+<div class="rounded-[1.8rem] border border-white/70 bg-white/55 px-5 py-5 shadow-[0_18px_50px_-30px_rgba(50,47,34,0.5)]">
+<p class="text-3xl font-black tracking-tight text-secondary">72h</p>
+<p class="mt-2 text-sm font-semibold uppercase tracking-[0.16em] text-on-surface-variant">Para salir a testear</p>
+</div>
+</div>
+</div>
+
+<div class="relative lg:justify-self-end">
+<div class="absolute -left-12 top-10 h-40 w-40 rounded-full bg-secondary-container/50 blur-3xl"></div>
+<div class="absolute -right-10 bottom-10 h-44 w-44 rounded-full bg-primary-container/25 blur-3xl"></div>
+<div class="relative overflow-hidden rounded-[2.5rem] border border-white/70 bg-[linear-gradient(180deg,rgba(255,255,255,0.74),rgba(248,240,220,0.86))] p-5 shadow-[0_36px_90px_-40px_rgba(50,47,34,0.7)]">
+<div class="flex items-center justify-between rounded-[1.6rem] bg-tertiary px-5 py-4 text-on-tertiary">
+<div>
+<p class="text-xs font-bold uppercase tracking-[0.2em] text-tertiary-container/80">Campa&ntilde;as con calle</p>
+<p class="mt-1 font-headline text-2xl font-black uppercase tracking-tight">Ideas que venden</p>
+</div>
+<span class="material-symbols-outlined text-3xl">restaurant</span>
+</div>
+<div class="relative mt-5 overflow-hidden rounded-[2rem]">
+<img alt="Hamburguesa con sustancia" class="h-[26rem] w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBhS2YrdCU6qX4-FB4mDfsJbLY4tRY8cFmqiLpbZqA07Jy9Uu5m3sD5zpDm7XItdS-rqmQTu0CQ9H47C_pFcC-2tqoVtbxwM8STMAv5LTyGKORtV1n_iBXDXACdVv6cHVoK_9nvfGOgSYghRKYk1cq_kkC4edHUt0nsaRabec3jjGXE4S2RiBJNvsLgt57kJiu4DkNLgwEjpYigQ36wY95o7HBQXaANAntLUHc1QgzEisUj1d5Of_n2vc1fgAU4uBo7SF2UWjH31bH"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1d1712]/40 via-transparent to-transparent"></div>
+<div class="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
+<div class="max-w-[12rem] rounded-[1.5rem] bg-[#1d1712]/80 px-4 py-3 text-white backdrop-blur">
+<p class="text-xs font-bold uppercase tracking-[0.18em] text-white/65">Posicionamiento</p>
+<p class="mt-1 text-sm leading-relaxed text-white/90">Nada gen&eacute;rico. Bajamos la identidad de la marca a piezas que se entienden r&aacute;pido.</p>
+</div>
+<div class="rounded-full bg-white/90 px-4 py-3 text-right text-on-surface shadow-lg">
+<p class="text-xs font-bold uppercase tracking-[0.18em] text-on-surface-variant">Desde branding</p>
+<p class="text-xl font-black tracking-tight">hasta pauta</p>
+</div>
+</div>
+</div>
+<div class="mt-5 grid gap-4 sm:grid-cols-2">
+<div class="rounded-[1.7rem] bg-surface px-5 py-5 shadow-[0_18px_40px_-28px_rgba(50,47,34,0.45)]">
+<p class="text-xs font-bold uppercase tracking-[0.18em] text-on-surface-variant">Tono de marca</p>
+<p class="mt-2 font-headline text-2xl font-black uppercase tracking-tight text-on-surface">Directo, rico y memorable</p>
+</div>
+<div class="rounded-[1.7rem] bg-primary px-5 py-5 text-on-primary shadow-[0_18px_40px_-28px_rgba(156,63,0,0.8)]">
+<p class="text-xs font-bold uppercase tracking-[0.18em] text-on-primary/75">Output semanal</p>
+<p class="mt-2 font-headline text-2xl font-black uppercase tracking-tight">Contenido, pauta y data</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<section class="px-6 pb-8">
+<div class="mx-auto flex max-w-6xl flex-wrap items-center gap-3 rounded-[2rem] border border-white/70 bg-white/45 px-5 py-4 shadow-[0_20px_40px_-30px_rgba(50,47,34,0.45)]">
+<span class="text-xs font-bold uppercase tracking-[0.2em] text-on-surface-variant">Lo que metemos en la cocina:</span>
+<span class="rounded-full bg-surface px-4 py-2 text-sm font-semibold text-on-surface">Contenido con identidad</span>
+<span class="rounded-full bg-surface px-4 py-2 text-sm font-semibold text-on-surface">Campa&ntilde;as con criterio</span>
+<span class="rounded-full bg-surface px-4 py-2 text-sm font-semibold text-on-surface">Branding aterrizado</span>
+<span class="rounded-full bg-surface px-4 py-2 text-sm font-semibold text-on-surface">Performance sin humo</span>
+</div>
+</section>
+
+<section class="px-6 py-20 md:py-24" id="laburo">
+<div class="mx-auto max-w-6xl">
+<div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+<div class="max-w-2xl">
+<p class="text-sm font-bold uppercase tracking-[0.22em] text-primary">Nuestro laburo</p>
+<h2 class="mt-3 font-headline text-4xl font-black uppercase leading-none tracking-[-0.05em] text-on-surface sm:text-5xl md:text-6xl">
+Casos con idea,
+<span class="block text-tertiary">ritmo y resultados.</span>
+</h2>
+</div>
+<p class="max-w-xl text-lg leading-relaxed text-on-surface-variant">
+Le damos forma a marcas que necesitan vender mejor, sonar distinto y sostener una presencia que no parezca improvisada.
+</p>
+</div>
+
+<div class="mt-12 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
+<article class="overflow-hidden rounded-[2.4rem] border border-white/70 bg-tertiary text-on-tertiary shadow-[0_28px_70px_-34px_rgba(57,100,85,0.7)]">
+<div class="grid gap-6 p-7 md:grid-cols-[1fr_15rem] md:p-8">
+<div>
+<p class="text-sm font-bold uppercase tracking-[0.2em] text-tertiary-container/75">Caso destacado</p>
+<h3 class="mt-3 font-headline text-3xl font-black uppercase tracking-tight sm:text-4xl">Parrilla de barrio que pas&oacute; a vender por DM</h3>
+<p class="mt-4 max-w-2xl text-base leading-relaxed text-tertiary-container">
+Ordenamos el mensaje, limpiamos la oferta y activamos un sistema de contenidos cortos con pauta local para convertir alcance en consultas reales.
+</p>
+<div class="mt-8 flex flex-wrap gap-3">
+<span class="rounded-full bg-white/12 px-4 py-2 text-sm font-semibold">Brand voice</span>
+<span class="rounded-full bg-white/12 px-4 py-2 text-sm font-semibold">Contenido short-form</span>
+<span class="rounded-full bg-white/12 px-4 py-2 text-sm font-semibold">Meta Ads</span>
+</div>
+</div>
+<div class="grid gap-4 self-start">
+<div class="rounded-[1.8rem] bg-white/10 p-5">
+<p class="text-xs font-bold uppercase tracking-[0.18em] text-tertiary-container/75">Resultado</p>
+<p class="mt-2 text-4xl font-black tracking-tight">+41%</p>
+<p class="mt-2 text-sm text-tertiary-container">Consultas desde Instagram en 6 semanas.</p>
+</div>
+<div class="rounded-[1.8rem] bg-white/10 p-5">
+<p class="text-xs font-bold uppercase tracking-[0.18em] text-tertiary-container/75">Orden interno</p>
+<p class="mt-2 text-4xl font-black tracking-tight">3 pilares</p>
+<p class="mt-2 text-sm text-tertiary-container">Oferta, tono y sistema de piezas semanales.</p>
+</div>
+</div>
+</div>
+</article>
+
+<div class="grid gap-6">
+<article class="rounded-[2.2rem] border border-white/70 bg-white/60 p-7 shadow-[0_24px_60px_-34px_rgba(50,47,34,0.5)]">
+<p class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Lanzamiento</p>
+<h3 class="mt-3 font-headline text-3xl font-black uppercase tracking-tight text-on-surface">Marca nueva, identidad clara desde d&iacute;a uno</h3>
+<p class="mt-4 text-base leading-relaxed text-on-surface-variant">
+Naming visual, tono, piezas fundacionales y primeras campa&ntilde;as para arrancar con coherencia y no a los manotazos.
+</p>
+</article>
+<article class="rounded-[2.2rem] border border-primary/15 bg-primary px-7 py-8 text-on-primary shadow-[0_24px_60px_-34px_rgba(156,63,0,0.7)]">
+<p class="text-sm font-bold uppercase tracking-[0.2em] text-on-primary/70">Performance</p>
+<h3 class="mt-3 font-headline text-3xl font-black uppercase tracking-tight">Pauta optimizada con lectura real del negocio</h3>
+<p class="mt-4 text-base leading-relaxed text-on-primary/85">
+No miramos m&eacute;tricas de vanidad. Ajustamos la inversi&oacute;n seg&uacute;n ventas, calidad de leads y capacidad operativa.
+</p>
+</article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="relative px-6 py-20 md:py-24" id="servicios">
+<div class="absolute inset-x-0 top-0 -z-10 h-full bg-[linear-gradient(180deg,rgba(248,240,220,0.55),rgba(239,232,210,0.9))]"></div>
+<div class="mx-auto max-w-6xl">
+<div class="mb-14 flex flex-col gap-6 md:mb-16 md:flex-row md:items-end md:justify-between">
+<div class="max-w-2xl">
+<p class="text-sm font-bold uppercase tracking-[0.22em] text-primary">Servicios</p>
+<h2 class="mt-3 font-headline text-4xl font-black uppercase leading-none tracking-[-0.05em] text-on-surface sm:text-5xl md:text-6xl">
+Nuestro
+<span class="block text-tertiary">men&uacute;.</span>
+</h2>
+</div>
+<p class="max-w-lg text-lg leading-relaxed text-on-surface-variant">
+Tres frentes para que la marca se vea mejor, comunique mejor y convierta mejor. Todo conectado, no como piezas sueltas.
+</p>
+</div>
+
+<div class="grid gap-6 lg:grid-cols-3">
+<article class="group flex h-full flex-col rounded-[2.2rem] border border-white/70 bg-white/60 p-8 shadow-[0_24px_60px_-36px_rgba(50,47,34,0.45)] transition-transform duration-300 hover:-translate-y-1">
+<div class="flex items-start justify-between gap-4">
+<span class="material-symbols-outlined text-5xl text-primary" style="font-variation-settings: 'FILL' 1;">campaign</span>
+<span class="rounded-full bg-secondary-container px-4 py-3 font-headline text-2xl font-black text-on-secondary-container transition-transform duration-300 group-hover:-rotate-6">01</span>
+</div>
+<h3 class="mt-8 font-headline text-3xl font-black uppercase tracking-tight text-on-surface">Social Media</h3>
+<p class="mt-4 text-base leading-relaxed text-on-surface-variant">
+Planificaci&oacute;n, concepto, guionado, dise&ntilde;o y ritmo editorial para que la cuenta tenga una voz reconocible y no un collage de posteos.
+</p>
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="rounded-full bg-surface px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-surface">Instagram</span>
+<span class="rounded-full bg-surface px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-surface">TikTok</span>
+<span class="rounded-full bg-surface px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-surface">Calendario</span>
+</div>
+</article>
+
+<article class="group flex h-full flex-col rounded-[2.2rem] border border-white/70 bg-white/60 p-8 shadow-[0_24px_60px_-36px_rgba(50,47,34,0.45)] transition-transform duration-300 hover:-translate-y-1 lg:translate-y-8">
+<div class="flex items-start justify-between gap-4">
+<span class="material-symbols-outlined text-5xl text-tertiary" style="font-variation-settings: 'FILL' 1;">insights</span>
+<span class="rounded-full bg-primary-container px-4 py-3 font-headline text-2xl font-black text-on-primary-container transition-transform duration-300 group-hover:rotate-6">02</span>
+</div>
+<h3 class="mt-8 font-headline text-3xl font-black uppercase tracking-tight text-on-surface">Estrategia</h3>
+<p class="mt-4 text-base leading-relaxed text-on-surface-variant">
+Posicionamiento, lectura de competencia, propuesta de valor y arquitectura de mensajes para que la marca deje de sonar gen&eacute;rica.
+</p>
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="rounded-full bg-surface px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-surface">Branding</span>
+<span class="rounded-full bg-surface px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-surface">Research</span>
+<span class="rounded-full bg-surface px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-surface">Oferta</span>
+</div>
+</article>
+
+<article class="group flex h-full flex-col rounded-[2.2rem] bg-tertiary p-8 text-on-tertiary shadow-[0_28px_70px_-34px_rgba(57,100,85,0.7)] transition-transform duration-300 hover:-translate-y-1 lg:translate-y-16">
+<div class="flex items-start justify-between gap-4">
+<span class="material-symbols-outlined text-5xl text-tertiary-container" style="font-variation-settings: 'FILL' 1;">ads_click</span>
+<span class="rounded-full bg-surface-bright px-4 py-3 font-headline text-2xl font-black text-primary transition-transform duration-300 group-hover:-rotate-6">03</span>
+</div>
+<h3 class="mt-8 font-headline text-3xl font-black uppercase tracking-tight text-on-tertiary">Paid Media</h3>
+<p class="mt-4 text-base leading-relaxed text-tertiary-container">
+Armado de campa&ntilde;as, lectura de audiencias, creatividades y optimizaci&oacute;n semanal para meter plata donde realmente devuelve.
+</p>
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="rounded-full bg-white/12 px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-tertiary">Meta Ads</span>
+<span class="rounded-full bg-white/12 px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-tertiary">Google Ads</span>
+<span class="rounded-full bg-white/12 px-3 py-1 text-sm font-semibold uppercase tracking-[0.08em] text-on-tertiary">Reporting</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="px-6 py-20 md:py-24" id="equipo">
+<div class="mx-auto max-w-6xl">
+<div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+<div class="max-w-2xl">
+<p class="text-sm font-bold uppercase tracking-[0.22em] text-primary">Equipo</p>
+<h2 class="mt-3 font-headline text-4xl font-black uppercase leading-none tracking-[-0.05em] text-on-surface sm:text-5xl md:text-6xl">
+Pocas manos,
+<span class="block text-tertiary">mucho criterio.</span>
+</h2>
+</div>
+<p class="max-w-xl text-lg leading-relaxed text-on-surface-variant">
+Laburamos cerca, sin capas innecesarias. Estrategia, creatividad y pauta sentadas en la misma mesa para tomar decisiones m&aacute;s r&aacute;pido.
+</p>
+</div>
+
+<div class="mt-12 grid gap-6 md:grid-cols-3">
+<article class="rounded-[2.2rem] border border-white/70 bg-white/60 p-7 shadow-[0_24px_60px_-36px_rgba(50,47,34,0.45)]">
+<p class="text-sm font-bold uppercase tracking-[0.18em] text-primary">Direcci&oacute;n</p>
+<h3 class="mt-3 font-headline text-3xl font-black uppercase tracking-tight text-on-surface">Estrategia con olfato comercial</h3>
+<p class="mt-4 text-base leading-relaxed text-on-surface-variant">
+Leemos el negocio antes de pensar piezas. Primero se ordena qu&eacute; hay que decir; despu&eacute;s se dise&ntilde;a c&oacute;mo decirlo.
+</p>
+</article>
+<article class="rounded-[2.2rem] border border-white/70 bg-white/60 p-7 shadow-[0_24px_60px_-36px_rgba(50,47,34,0.45)]">
+<p class="text-sm font-bold uppercase tracking-[0.18em] text-primary">Creatividad</p>
+<h3 class="mt-3 font-headline text-3xl font-black uppercase tracking-tight text-on-surface">Contenido con tono propio</h3>
+<p class="mt-4 text-base leading-relaxed text-on-surface-variant">
+No hacemos plantillas sin alma. Bajamos la identidad de la marca a piezas concretas, entendibles y con memoria.
+</p>
+</article>
+<article class="rounded-[2.2rem] bg-tertiary p-7 text-on-tertiary shadow-[0_28px_70px_-34px_rgba(57,100,85,0.7)]">
+<p class="text-sm font-bold uppercase tracking-[0.18em] text-tertiary-container/75">Performance</p>
+<h3 class="mt-3 font-headline text-3xl font-black uppercase tracking-tight">Data para decidir, no para decorar</h3>
+<p class="mt-4 text-base leading-relaxed text-tertiary-container">
+Cada campa&ntilde;a deja aprendizajes accionables. Probamos r&aacute;pido, ajustamos r&aacute;pido y sostenemos lo que funciona.
+</p>
+</article>
+</div>
+</div>
+</section>
+
+<section class="px-6 pb-20 pt-6 md:pb-24" id="hablemos">
+<div class="mx-auto grid max-w-6xl gap-8 rounded-[2.7rem] bg-[linear-gradient(135deg,#396455_0%,#26483e_100%)] px-7 py-10 text-on-tertiary shadow-[0_32px_80px_-36px_rgba(39,62,53,0.85)] md:grid-cols-[1.1fr_0.9fr] md:px-10 md:py-12">
+<div class="max-w-2xl">
+<p class="text-sm font-bold uppercase tracking-[0.22em] text-tertiary-container/75">Hablemos</p>
+<h2 class="mt-3 font-headline text-4xl font-black uppercase leading-none tracking-[-0.05em] sm:text-5xl md:text-6xl">
+Si tu marca tiene hambre,
+<span class="block text-secondary-container">armemos la mesa.</span>
+</h2>
+<p class="mt-5 text-lg leading-relaxed text-tertiary-container">
+Tra&eacute; tu contexto, tus dudas o tu quilombo actual. Nosotros lo convertimos en una hoja de ruta clara, accionable y con prioridades.
+</p>
+</div>
+<div class="flex flex-col justify-between gap-5 rounded-[2rem] bg-white/10 p-6 backdrop-blur">
+<div class="grid gap-3 text-sm font-semibold uppercase tracking-[0.14em] text-tertiary-container/85">
+<div class="rounded-[1.3rem] bg-white/10 px-4 py-3">Diagn&oacute;stico de marca</div>
+<div class="rounded-[1.3rem] bg-white/10 px-4 py-3">Plan de contenidos</div>
+<div class="rounded-[1.3rem] bg-white/10 px-4 py-3">Setup de pauta</div>
+</div>
+<a class="inline-flex items-center justify-center gap-2 rounded-full bg-secondary-container px-6 py-4 font-headline text-base font-bold uppercase tracking-[0.14em] text-on-secondary-container transition-transform duration-300 hover:-translate-y-1" href="mailto:hola@elbodegondigital.com">
+hola@elbodegondigital.com
+<span class="material-symbols-outlined text-xl">call_made</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="px-6 pb-10">
+<div class="mx-auto flex max-w-6xl flex-col gap-6 border-t border-[#396455]/15 pt-8 md:flex-row md:items-end md:justify-between">
+<div>
+<span class="block font-headline text-4xl font-black text-primary">EL BODEG&Oacute;N</span>
+<p class="mt-3 text-sm uppercase tracking-[0.18em] text-on-surface-variant">&copy; 2026 El Bodeg&oacute;n Digital. Hecho con sustancia en Buenos Aires.</p>
+</div>
+<div class="flex flex-wrap gap-5 text-sm font-semibold uppercase tracking-[0.18em] text-on-surface-variant">
+<a class="transition-colors hover:text-primary" href="#">Instagram</a>
+<a class="transition-colors hover:text-primary" href="#">Behance</a>
+<a class="transition-colors hover:text-primary" href="#">LinkedIn</a>
+<a class="transition-colors hover:text-primary" href="#">Privacidad</a>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

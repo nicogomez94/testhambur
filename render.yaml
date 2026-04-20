@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: testhambur
+    runtime: static
+    buildCommand: cp code.html index.html
+    staticPublishPath: .
